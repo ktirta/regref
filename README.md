@@ -2,7 +2,7 @@
 
 ## 🎯 Overview
 
-Regression Refinement is a Python implementation of [**RankRefine**](https://arxiv.org/abs/2508.16495) (**NeurIPS 2025**) and [**RankRefine++**](https://openreview.net/forum?id=b2tBRLic4V). Regression Refinement improves regression predictions by incorporating pairwise ranking information obtained from an external ranker.
+Regression Refinement is a Python implementation of [**RankRefine**](https://arxiv.org/abs/2508.16495) (**NeurIPS 2025**) and [**RankRefine++**](https://openreview.net/forum?id=b2tBRLic4V) (**ICLR 2026**). Regression Refinement improves regression predictions by incorporating pairwise ranking information obtained from an external ranker.
 
 Both RankRefine and RankRefine++ work when we have:
 1. A regression model with predictions and uncertainties
